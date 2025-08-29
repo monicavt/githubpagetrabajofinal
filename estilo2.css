@@ -1,0 +1,252 @@
+
+body{
+    background-color: orange;
+}
+header{
+    text-align: center;
+}
+img{
+    border-radius: 50%;
+    width: 300px;
+    height: 200px;
+    background-color: orangered;
+    margin: 5px;
+    padding: 5px;
+}
+#page-actividades .contenedor{
+    width: 100%;
+    max-width:1200px ;
+    margin: auto;
+    padding: 30px 15px;
+    background: lightcoral;
+    
+    /* Grid */
+    display: grid;
+    grid-template-columns: auto;
+    gap: 20px;
+}
+#page-actividades a{
+    text-decoration: none;
+    text-align: center;
+}
+
+#page-actividades .columna{
+    background: darkolivegreen;
+    min-height: 400px;
+    min-width: 400px;
+
+    /* Grid */
+    display: grid;
+    grid-template-columns: 3fr 3fr 3fr;
+    gap: 10px;
+}
+#page-actividades .elem1{
+    min-height: 200px;
+    background-image: url(../img/+lucesentrada.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem2{
+    min-height: 400px;
+    background-image: url(../img/+bilio.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem3{
+    min-height: 400px;
+    background-image: url(../img/+fotosala-infantil.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem4{
+    min-height: 400px;
+    background-image: url(../img/+fotoferia3.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem5{
+    min-height: 400px;
+    background-image: url(../img/+fotovisitaescuela.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem6{
+    min-height: 400px;
+    background-image: url(../img/+fotoestante-socio.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem7{
+    min-height: 200px; 
+    background-image: url(../img/+fotocine2.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem8{
+    min-height: 400px;
+    background-image: url(../img/+fototallerliteratura.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem9{
+    min-height: 400px;
+    background-image: url(../img/+fotomusicatango.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem10{
+    min-height: 400px;
+    background-image: url(../img/+fototeatro2.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem11{
+    min-height: 400px;
+    background-image: url(../img/+fotoagedrez.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .elem12{
+    min-height: 400px;
+    background-image: url(../img/+presentacion.jpg);
+    background-repeat: no-repeat;
+}
+#page-actividades .textos h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: center;
+}
+#page-actividades .textos h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: center;
+}
+#page-actividades .textos mark{
+    background-color: lightpink
+}
+
+#page-somos .textos h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align: center;  
+}
+#page-somos .textos h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: darkslategrey;
+    text-align: left;
+}
+#page-somos a{
+     text-decoration: none;
+     text-align: center;
+}
+#page-somos .textos p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: maroon;;
+}
+#page-somos .textos h3{
+    background-image: url(../img/+fotoarchivo1.jpg);
+    background-repeat: no-repeat;
+    background-position: auto;
+    width: 800px;
+    height: 400px;
+    justify-self: center;
+    
+}
+#page-somos mark{
+    background-color: coral;
+}
+#page-somos .textos img{
+    width: 400px;
+    height: 500px;
+    border-color: sienna;
+    border-radius: 0%;
+    display: flex;
+    justify-self: center;
+}
+#page-contacto footer .seccion-1{
+    text-align: center;
+    position: absolute;
+    width: 80%;
+    bottom: 90;
+    margin: 35px;
+    padding: 35px;
+    background-color: orange;
+    width: 90%;
+    
+}
+#page-contacto h4{
+    font-size: 25px;
+    padding: 10px;
+}
+#page-contacto p{
+    padding: 3px;
+    font-size: 20px;
+}
+#page-contacto h3{
+    font-size: 20px;
+    padding: 10px;
+    color: antiquewhite;
+}
+#page-contacto .seccion-1{
+    display: flex;
+    padding: 10px;
+    background-color: gray;
+    color: bisque;
+    flex-grow: 1;
+    justify-content: space-around;
+}
+#page-contacto .seccion-1 a{
+    display: flex;
+    color: bisque;
+    text-decoration: none;
+}
+
+#page-contacto .seccion-1 .redes-sociales{
+    display: flex;
+    justify-content: space-around;
+}
+#page-contacto .seccion-1 .redes-sociales img{
+    width: auto;
+    height: auto;
+
+}
+#page-contacto .redes sociales a{
+    font-size: 20px;
+}
+#page-contacto footer{
+    padding: 100px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#page-contacto footer h2{
+    color: brown;
+}
+#page-contacto footer .form-group{
+    display: flex;
+}
+#page-contacto footer .campo{
+    padding: 13px 10px;
+    background-color: slategrey;
+    color: coral;
+    outline: none;
+    font-size: 16px;
+    margin: 0 5px 5px 0;
+    border: 0;
+}
+#page-contacto footer .campo::placeholder{
+    color: antiquewhite;
+    text-transform: capitalize;
+}
+@media(max-width:900px){
+    #page-contacto footer{
+        padding: 30px;
+    }
+    #page-contacto .form-group{
+        flex-direction: column;
+    }
+}
+
+
+
+
+@media screen and (max-width:800px) {
+    #page-actividades .contenedor{
+        grid-template-columns:1fr;
+    }
+    #page-actividades .columna{
+        grid-template-columns:1fr;
+    }
+}

@@ -1,0 +1,170 @@
+
+* {
+    padding: 5px;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    background-color: yellow;
+}
+.navegacion{
+    width: 100%;
+}
+
+.navegacion img {
+    border-radius: 50%;
+    width: 400px;
+    height: 200px;
+}
+.navegacion {
+    display: flex;
+    justify-content: center;
+    padding: 2px;
+}
+  .enlaces{
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+.enlaces a {
+    color: darkred;
+    text-decoration: none;
+    transition: color 0.4s;
+}
+.enlaces a:hover {
+    color: white;
+    background: darkorange;
+    border-radius: 2px;
+}
+.enlaces a ul{
+    color: darkred;
+}
+.enlaces li:hover ul{
+    display:block
+}
+.enlaces ul {
+    display: none;
+    position: absolute;
+    list-style: none;
+}
+main .contenido-nosotros {
+    background-image: url(../img/-fotoentrada-patio.png);
+    background-repeat: no-repeat;
+    background-position:90%;
+    display: flex;
+    padding: 5%;
+    background-color: orange;
+    height: 300px;
+}
+ .contenido-nosotros h1 {
+    color:bisque;
+    text-align: center;
+    font-size: .2px;
+}
+ .contenido-nosotros h2 {
+    text-align: center;
+    color: black;
+    font-size: .2px;
+ 
+}
+ .container h2{
+    width: 100%;
+    color: darkred;
+    text-align: center;
+    font-size: 50px;
+    padding: 5px;
+    margin: 5px;
+    background-color: coral;
+    justify-self: center;
+}
+
+ #carouselbiblioCaptions .carousel-inner{
+    background-color: darkorange;
+ }
+
+ #carouselbiblioCaptions .carousel-item .carousel-caption{
+    bottom: 75%;
+ }
+ #carouselbiblioCaptions .carousel-item .carousel-caption h5{
+    font-size: 60px;
+    font-style: oblique;
+    text-align: center;
+ }
+ #carouselbiblioCaptions .carousel-item img{
+    height: 500px;
+    background-color: darkgoldenrod;
+ }
+footer{
+    text-align: center;
+    position: absolute;
+    width: 80%;
+    bottom: 90;
+    justify-self: center;
+    margin: 35px;
+    padding: 35px;
+    background-color: orange;
+    width: 90%;
+}
+footer h4{
+    font-size: 25px;
+    padding: 10px;
+}
+footer p{
+    padding: 3px;
+    font-size: 20px;
+}
+footer .seccion-1{
+    display: flex;
+    padding: 10px;
+    background-color: gray;
+    color: bisque;
+    flex-grow: 1;
+    justify-content: space-around;
+}
+footer .seccion-1 a{
+    display: flex;
+    color: bisque;
+    text-decoration: none;
+}
+footer .seccion-2{
+    background-color: gray;
+    padding:5px;
+    color: bisque;
+
+}
+footer .redes sociales{
+    display: flex;
+    justify-content: center;
+}
+footer .redes sociales a{
+    margin:8px;
+    font-size: 20px;
+
+}
+
+
+@media screen and (max-width: 768px) {
+    .contenedor {
+        width: 90%;
+    }
+    .navegacion {
+        display: block;
+    }
+    .navegacion img {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .navegacion .enlaces {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    footer .seccion-1{
+        display: block;
+    }
+}             
+
